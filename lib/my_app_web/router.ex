@@ -42,4 +42,14 @@ defmodule MyAppWeb.Router do
       forward "/mailbox", Plug.Swoosh.MailboxPreview
     end
   end
+
+  def swagger_info do
+    %{
+      basePath: "/api",
+      info: %{
+        version: "0.0.1",
+        title: "My App With Swagger"
+      }
+    }
+  end
 end

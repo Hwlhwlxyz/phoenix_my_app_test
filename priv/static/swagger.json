@@ -1,0 +1,11 @@
+{
+  "info": {
+    "version": "0.0.1",
+    "title": "My App With Swagger"
+  },
+  "host": "localhost:4000",
+  "definitions": {},
+  "paths": {},
+  "basePath": "/api",
+  "swagger": "2.0"
+}
