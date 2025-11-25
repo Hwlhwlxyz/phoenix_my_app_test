@@ -52,4 +52,8 @@ defmodule MyAppWeb.Router do
       }
     }
   end
+
+  scope "/api/swagger" do
+    forward "/", PhoenixSwagger.Plug.SwaggerUI, otp_app: :my_app, swagger_file: "swagger.json"
+  end
 end
