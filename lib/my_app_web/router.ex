@@ -1,4 +1,5 @@
 defmodule MyAppWeb.Router do
+  require Logger
   use MyAppWeb, :router
 
   pipeline :browser do
@@ -54,6 +55,7 @@ defmodule MyAppWeb.Router do
   end
 
   scope "/api/swagger" do
+    Logger.info("swagger ui: /api/swagger")
     forward "/", PhoenixSwagger.Plug.SwaggerUI, otp_app: :my_app, swagger_file: "swagger.json"
   end
 end
