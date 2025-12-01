@@ -51,7 +51,7 @@ end
     operation_id("list_users")
     paging
 
-    response(200, "OK", Schema.ref(:UserList))
+    response(200, "OK", Schema.ref(:Users))
     response(400, "Client Error")
   end
 
